@@ -28,7 +28,10 @@ In order to run a a calculation on a molecule, a quantum calculation must be don
    ADD     a set of symmetry-related atoms
    PROCEED
    QUIT
-
  Which? <ADD> ADD
 -Enter the atomic number for this atom:1
+-Enter the label for this atom: <H >
+-  Enter the Cartesian coordinates for one of these atoms:
+   --> 0 0 -0.7
+
 
