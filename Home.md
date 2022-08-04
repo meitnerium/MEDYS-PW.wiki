@@ -5,7 +5,8 @@ Welcome to the MEDYS-PW wiki!
 Compilation of the code can be done with the following command : 
 
 - aclocal 
--  automake --add-missing
+- mkdir ./build-aux
+- automake --add-missing
 - autoconf
 - ./configure
 - make
